@@ -1,0 +1,23 @@
+# Desenvolvimento com hot reload: pnpm docker:up (= docker compose -f compose.dev.yaml up --build --watch)
+# O Compose Watch copia para o container o que você edita no host; o vite recarrega na hora.
+# Mudou package.json ou pnpm-lock.yaml: a imagem é refeita. Mudou configuração (vite, cloudflare, next): reinicia.
+services:
+  app:
+    build: .
+    image: atrio:dev
+    init: true
+    ports:
+      - "3004:3004"
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    develop:
+      watch:
+        - { action: sync, path: ./src, target: /app/src }
+        - { action: sync, path: ./public, target: /app/public }
+        - { action: sync+restart, path: ./worker, target: /app/worker }
+        - { action: sync+restart, path: ./next.config.ts, target: /app/next.config.ts }
+        - { action: sync+restart, path: ./vite.config.ts, target: /app/vite.config.ts }
+        - { action: sync+restart, path: ./cloudflare.config.ts, target: /app/cloudflare.config.ts }
+        - { action: sync+restart, path: ./tsconfig.json, target: /app/tsconfig.json }
+        - { action: rebuild, path: ./package.json }
+        - { action: rebuild, path: ./pnpm-lock.yaml }

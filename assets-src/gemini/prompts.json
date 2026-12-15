@@ -1,0 +1,36 @@
+{
+  "_nota": "Imagens de ambiente do Átrio. Modelo gemini-nano-banana-3, tamanho 2K. A API não expõe seed: refazer gera uma variação. Sem texto, sem logos, sem pessoas.",
+  "estilo": "Editorial architectural photography, natural light, 35mm lens, calm and precise composition, muted palette of off-white plaster, graphite and pale oak with a single deep emerald green accent and small polished brass details. No people, no text, no letters, no logos, no watermarks.",
+  "imagens": [
+    {
+      "nome": "noite",
+      "proporcao": "4:5",
+      "prompt": "An empty modern real estate office late at night. A smartphone lies on a pale oak desk with its screen softly glowing, the only warm light in the room. Blue dusk light through tall windows, off-white walls, graphite shelving, one deep emerald green chair pushed in."
+    },
+    {
+      "nome": "fachada",
+      "proporcao": "16:9",
+      "prompt": "The facade of a modern minimalist two-story house in off-white plaster with flat roofs and large windows, a deep emerald green front door with a slim brass handle, early morning sun casting long soft shadows across the wall, pale stone path, a single olive tree."
+    },
+    {
+      "nome": "interior",
+      "proporcao": "3:2",
+      "prompt": "A bright modern living room ready for a viewing: off-white walls, pale oak floor, a linen sofa, a graphite steel floor lamp with a brass detail, one deep emerald green velvet cushion, daylight pouring through a floor-to-ceiling window with sheer curtains."
+    },
+    {
+      "nome": "chaves",
+      "proporcao": "4:5",
+      "prompt": "Close-up of a set of brass house keys resting on an off-white stone counter beside a small deep emerald green ceramic dish, soft window light from the left, long shadow, shallow depth of field, a blurred bright hallway behind."
+    },
+    {
+      "nome": "porta",
+      "proporcao": "4:5",
+      "prompt": "A deep emerald green door standing half open at the end of an off-white hallway, warm daylight spilling through the gap onto a pale oak floor, brass handle catching the light, graphite door frame, quiet and inviting."
+    },
+    {
+      "nome": "atrio",
+      "proporcao": "16:9",
+      "prompt": "An architectural atrium: a double-height inner courtyard of off-white concrete with a large skylight, a single slender tree growing in the center, crisp geometric shadows moving across the walls, pale stone floor, one emerald green door in the distance."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "_nota": "Modelos gerados em 2026-12-14 com a Meshy CLI 0.8 (text-to-3d, preview de 20 créditos + refine de 10 créditos cada). A CLI não expõe semente: os IDs das tarefas ficam aqui como registro. Os arquivos originais (GLB, FBX, OBJ) ficam em assets-src/meshy/<nome>/ fora do git; o download pela tarefa expira em cerca de 3 dias.",
+  "estilo": "Stylized minimalist architectural scale model, matte off-white plaster, small polished brass accents, deep emerald green details, clean smooth surfaces, soft bevels, product design render, no text, no logos.",
+  "textura_base": "Matte off-white plaster architectural maquette, clean and uniform, no text, no dirt.",
+  "comando_preview": "meshy text-to-3d create --mode preview --prompt \"<prompt> <estilo>\" --target-formats glb,fbx,obj --async --format json --no-update-check",
+  "comando_refine": "meshy text-to-3d create --mode refine --preview-task-id <preview> --enable-pbr true --texture-resolution 2k --texture-prompt \"<textura>\" --target-formats glb,fbx,obj --async --format json --no-update-check",
+  "modelos": {
+    "house": {
+      "prompt": "A modern minimalist two-story house with flat roofs, large windows, a cantilevered upper volume and an emerald green front door, standing on a thin square base.",
+      "textura": "<textura_base> Deep emerald green front door, dark graphite glass windows, thin polished brass trim.",
+      "preview": "01a276dc-9ac9-7281-ba6a-3fce50136387",
+      "refine": "01a276de-e236-759d-961b-016594b38dcc"
+    },
+    "key": {
+      "prompt": "A single elegant house key with a round bow, attached by a ring to a small house-shaped keychain tag, polished brass.",
+      "textura": "Polished brass key and ring. House-shaped tag in matte off-white plaster with a deep emerald green door.",
+      "preview": "01a276dc-a661-7477-92e2-9e5da835ec67",
+      "refine": "01a276de-ec66-7613-ab0b-b4146fe8cc8c"
+    },
+    "phone": {
+      "prompt": "A smartphone standing upright with three rounded chat speech bubbles floating in front of its screen, bubbles in emerald green and off-white.",
+      "textura": "<textura_base> Phone body off-white with a dark graphite screen. Speech bubbles: two deep emerald green, one off-white.",
+      "preview": "01a276dc-b0ff-77b6-bb63-4309dded656a",
+      "refine": "01a276de-f90c-764e-807b-3a1948268ce0"
+    },
+    "calendar": {
+      "prompt": "A desk calendar block with spiral rings on top and a grid of day squares in relief on the front, one day square highlighted in emerald green.",
+      "textura": "<textura_base> Polished brass spiral rings. Day squares off-white, exactly one day square deep emerald green.",
+      "preview": "01a276dc-c076-75fa-9f8e-b5b58c565290",
+      "refine": "01a276df-04a6-7300-a779-ad9cb727ed63"
+    },
+    "floorplan": {
+      "prompt": "An apartment floor plan as a raised relief maquette: low walls extruded from a flat rectangular base, several rooms with door openings, seen as a tabletop model.",
+      "textura": "<textura_base> Walls off-white, floor slightly warmer beige, base edge with thin polished brass line.",
+      "preview": "01a276dc-cdfd-73f3-b03d-3cb82adde005",
+      "refine": "01a276df-10f4-7656-b52c-d716f94cec6e"
+    }
+  }
+}
