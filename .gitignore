@@ -1,0 +1,19 @@
+node_modules/
+.next/
+/out/
+.env
+.env.*
+!.env.example
+.DS_Store
+dist/
+.cloudflare/
+.wrangler/
+next-env.d.ts
+*.tsbuildinfo
+.vinext/
+# Assets: os originais pesados da Meshy (40 MB+ cada) e os quadros renderizados não entram no git.
+# Entram os prompts, os scripts, os .blend e os GLB reduzidos (assets-src/README.md).
+assets-src/meshy/*/
+assets-src/blender/frames/
+*.blend1
+__pycache__/
